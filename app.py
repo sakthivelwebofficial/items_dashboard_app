@@ -37,7 +37,7 @@ bins=[-10**9,-0.000001,30,10**9]
 labels=["Expired","Expiring Soon","Active"]
 df["Status"] = pd.cut(df["Days to Expiry"], bins=bins, labels=labels)
 
-st.title("📊 Simple Items Dashboard")
+st.title("📊 Resource ID Listing Dashboard")
 st.caption("Columns: SNo, Rec ID, Created Date, Modified Date, Expiry Date, Requestor Name, Department")
 
 c1,c2,c3,c4 = st.columns(4)
